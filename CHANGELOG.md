@@ -1,3 +1,5 @@
+## [1.26.72](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.71...v1.26.72) (2026-12-16)
+
 ## [1.26.71](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.70...v1.26.71) (2026-12-11)
 
 ## [1.26.70](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.69...v1.26.70) (2026-12-08)
