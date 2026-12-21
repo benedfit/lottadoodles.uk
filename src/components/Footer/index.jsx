@@ -21,6 +21,7 @@ const links = {
     preposition: 'via'
   },
   TikTok: { icon: 'simple-icons:tiktok' },
+  X: { icon: 'simple-icons:x' },
   Instagram: { icon: 'simple-icons:instagram' },
   YouTube: { icon: 'simple-icons:youtube', verb: 'Subscribe to' }
 }
