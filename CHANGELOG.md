@@ -1,3 +1,9 @@
+## [1.27.0](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.77...v1.27.0) (2026-12-21)
+
+### Features
+
+* **socials:** add link to X ([#846](https://github.com/benedfit/lottadoodles.uk/issues/846)) ([c5817df](https://github.com/benedfit/lottadoodles.uk/commit/c5817dfeaedc3d602d87ee457368b079452d86f1))
+
 ## [1.26.77](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.76...v1.26.77) (2026-12-19)
 
 ## [1.26.76](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.75...v1.26.76) (2026-12-17)
