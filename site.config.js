@@ -19,7 +19,8 @@ const config = {
     Instagram: 'https://www.instagram.com/lotta.doodles',
     TikTok: 'https://www.tiktok.com/@lotta.doodles',
     VGen: 'https://vgen.co/lottadoodles',
-    YouTube: 'https://www.youtube.com/@lottadoodles'
+    YouTube: 'https://www.youtube.com/@lottadoodles',
+    X: 'https://x.com/lottadoodles'
   }
 }
 
