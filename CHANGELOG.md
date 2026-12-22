@@ -1,3 +1,9 @@
+## [1.27.1](https://github.com/benedfit/lottadoodles.uk/compare/v1.27.0...v1.27.1) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @newhighsco/press-start to v2.11.1 ([#847](https://github.com/benedfit/lottadoodles.uk/issues/847)) ([2419ede](https://github.com/benedfit/lottadoodles.uk/commit/2419ede3aa206e2b5824be6721845c09f333da5d))
+
 ## [1.27.0](https://github.com/benedfit/lottadoodles.uk/compare/v1.26.77...v1.27.0) (2026-12-21)
 
 ### Features
