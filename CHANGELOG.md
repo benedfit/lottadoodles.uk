@@ -1,3 +1,9 @@
+## [1.27.2](https://github.com/benedfit/lottadoodles.uk/compare/v1.27.1...v1.27.2) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency sass to v2.3.0 ([#848](https://github.com/benedfit/lottadoodles.uk/issues/848)) ([b1c6ed3](https://github.com/benedfit/lottadoodles.uk/commit/b1c6ed3cafbbc1cd857d14f377ebe416317dc25d))
+
 ## [1.27.1](https://github.com/benedfit/lottadoodles.uk/compare/v1.27.0...v1.27.1) (2026-12-22)
 
 ### Bug Fixes
